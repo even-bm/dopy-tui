@@ -26,6 +26,9 @@ class TaskList:
         for task_nr in range(len(dictionary)):
             self._list.append(Task.from_dict(dictionary[task_nr]))
 
+    def __getitem__(self, index):
+        return self._list[index]
+
     def __str__(self):
         i = 0
         acc = ""
